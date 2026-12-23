@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# never commit firmware or anything made from it
+*.raw
+*.img
+*.ver
+vmlinuz*
+essentials
+AppUpgrade
+.lge.*
